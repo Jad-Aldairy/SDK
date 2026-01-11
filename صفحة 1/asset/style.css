@@ -1,0 +1,120 @@
+html, body {
+  height: 100%;
+  margin: 0%;
+}
+body{
+    display: flex;
+    flex-direction: column;
+}
+button{
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 15px;
+    border: 3px solid rgb(0, 0, 0);
+    background-color: rgb(124, 0, 103);
+    color: white;
+}
+.dev-upheadar{
+    text-align:center ;
+    width: 100%;
+    background-color: black;
+    color: aliceblue;  
+}
+.profile-image{
+    align-items: end ;
+   cursor: pointer;
+   width: 50px;
+   height: 50px;
+   border: 3px;
+   border-color: black;
+   border-radius: 10px; 
+}
+p{
+    margin: 0px;
+}
+
+
+.category{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    color: rgb(48, 48, 48);
+    background-color: orange;
+}
+.category-dev{
+    display: block;
+    width: 100%;
+    text-align: center;
+
+}
+.category-list{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    cursor: pointer;
+}
+main{
+    flex: 1;
+}
+.grid-area{
+    margin: 30px 15px 15px 15px;
+    display: grid;
+    grid-template-columns: auto auto auto ;
+    gap: 10px;
+    border: 3px solid yellowgreen;
+    padding: 15px;
+    border-radius: 15px;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    color: black;
+    background-color: rgb(255, 189, 65);
+    align-items: center;
+    justify-content: center;
+    border: 3px solid yellowgreen;
+    border-radius: 15px;
+}
+img{
+    width: 65%;
+    height: 55%;
+    border-radius: 15px;
+}
+footer{
+    
+
+}
+.main-footer{
+
+padding-top: 30px;
+    width: 100%;
+    height: 300px;
+    background-color: rgb(27, 27, 27);
+    display: flex;
+    color: orange;
+    flex-direction: row;
+    justify-content: space-around;
+}
+@media screen and (max-width: 600px) {  /*mobile area*/
+    .grid-area{
+    margin: 30px 15px 15px 15px;
+    display: grid;
+    grid-template-columns: auto;
+    gap: 10px;
+    border: 3px solid yellowgreen;
+    padding: 15px;
+    border-radius: 15px;
+    }
+}
+@media screen and (min-width: 601px) and (max-width: 1024px) { /*tablet area*/
+    .grid-area{
+    margin: 30px 15px 15px 15px;
+    display: grid;
+    grid-template-columns: auto auto ;
+    gap: 10px;
+    border: 3px solid yellowgreen;
+    padding: 15px;
+    border-radius: 15px;
+    }
+}
