@@ -1,0 +1,209 @@
+@property --rotate {
+  syntax: "<angle>";
+  initial-value: 132deg;
+  inherits: false;
+}
+
+:root {
+  --card-height: 30vh;
+  --card-width: calc(var(--card-height) / 1.5);
+}
+
+
+
+
+.best-product-card {
+  background: #191c29;
+  width: var(--card-width);
+  height: var(--card-height);
+  padding: 3px;
+  position: relative;
+  border-radius: 6px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  display: flex;
+  font-size: 1.5em;
+  color: rgb(88 199 250 / 0%);
+  cursor: pointer;
+  font-family: cursive;
+}
+
+.best-product-card:hover {
+/*   color: rgb(250, 88, 209);
+ */  transition: color 1s;
+}
+.best-product-card:hover:before, .best-product-card:hover:after {
+  animation: none;
+  opacity: 0;
+}
+
+
+.best-product-card::before {
+  content: "";
+  width: 104%;
+  height: 102%;
+  border-radius: 8px;
+  background-image: linear-gradient(
+    var(--rotate)
+    , #5ddcff, #3c67e3 43%, #4e00c2);
+    position: absolute;
+    z-index: -1;
+    top: -1%;
+    left: -2%;
+    animation: spin 2.5s linear infinite;
+}
+
+.best-product-card::after {
+  position: absolute;
+  content: "";
+  top: calc(var(--card-height) / 6);
+  left: 0;
+  right: 0;
+  z-index: -1;
+  height: 100%;
+  width: 100%;
+  margin: 0 auto;
+  transform: scale(0.8);
+  filter: blur(calc(var(--card-height) / 6));
+  background-image: linear-gradient(
+    var(--rotate)
+    , #5ddcff, #3c67e3 43%, #4e00c2);
+    opacity: 1;
+  transition: opacity .5s;
+  animation: spin 2.5s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    --rotate: 0deg;
+  }
+  100% {
+    --rotate: 360deg;
+  }
+}
+
+a {
+  color: #212534;
+  text-decoration: none;
+  font-family: sans-serif;
+  font-weight: bold;
+  margin-top: 2rem;
+}
+/*************** content of card ***************/
+.content-of-card{
+    display: flex;
+    flex-direction: column;
+    max-height: 100%;
+    max-width: 100%;
+    padding: 5px;
+}
+.best-product-card-image{
+    max-width: 100%;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: top;
+    border-radius: 6px;
+    border: 2px solid #8b0080;
+}
+.best-product-card-image img{
+    max-width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.best-product-card-content{
+    display: flex;
+    flex-direction: column;
+    max-height: 100%;
+    max-width: 100%;
+    padding: 5px;
+}
+.product-name{
+    font-size: 15px;
+    font-weight: bold;
+    font-family: 'Poppins', sans-serif;
+    color: #ffe307;
+    margin-bottom: 0px;
+    text-align: left;
+}
+.product-info{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap:4px;
+    flex-direction: column;
+}
+.product-price-and-rating{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:5px;
+    flex-direction: row;
+    font-size: 16px;
+    text-align: left;
+}
+.product-price{
+    font-size: 14px;
+    font-weight: bold;
+    font-family: 'Poppins', sans-serif;
+    color: #f0f0f0;
+    margin-bottom: 0px;
+}
+.product-rating{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:5px;
+    flex-direction: row;
+}
+.product-rating i{
+    color: #faf601;
+    font-size: 8px;
+}
+.product-rating i:hover{
+    color: #faf601;
+    cursor: pointer;
+}
+.product-rating i:hover:before{
+    content: "\f005";
+}
+
+.product-content{
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    color: #f0f0f0;
+    text-align: left;
+}
+.product-bottons{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:4px;
+    flex-direction: row;
+
+}
+.add-to-cart{
+    font-size: 13px;
+    font-weight: bold;
+    font-family: 'Poppins', sans-serif;
+    color: #000000;
+    background-color: #f7e600;
+    border-radius: 5px;
+    border: 1px solid #ffffff;
+    padding: 3px;
+    cursor: pointer;
+}
+.buy-now{
+    font-size: 13px;
+    font-weight: bold;
+    font-family: 'Poppins', sans-serif;
+    color: #f0f0f0;
+    background-color: #0d7000;
+    border-radius: 5px;
+    border: 1px solid #ffffff;
+    padding: 3px;
+    cursor: pointer;
+}
+
+ 

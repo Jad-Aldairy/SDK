@@ -1,0 +1,197 @@
+/****** Main Store ******/
+.main-content {
+    margin: 0px;
+    padding: 10px;
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+.main-products{
+    max-width: 70%;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+.product-card{
+    max-width: 200px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #181616;
+    border-radius: 20px;
+    padding: 10px;
+}
+.product-image-title{
+    display: flex;
+    justify-content: center;
+    gap:10px;
+}
+.product-title{
+    display: flex;
+    justify-content: center;
+    gap:2px;
+    flex-direction: column;
+}
+.product-state{
+    display: flex;
+    gap:5px;
+}
+.sell{
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1.5;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    background-color: #cc1508;
+    border-radius: 20px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.new{
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1.5;
+    color: #fdfdfd;
+    font-family: 'Poppins', sans-serif;
+    background-color: #1508cc;
+    border-radius: 20px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.product-title h3{
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1.5;
+    color: #333;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 0px;
+}
+.product-price{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap:5px;
+    padding: 0px;
+    max-height: 20px;
+}
+.new-price{
+    font-size: 15px;
+    font-weight: bold;
+    color: #009c2f;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 0px;
+}
+.old-price{
+    font-size: 12px;
+    font-weight: bold;
+    color: #ff0000;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: line-through;
+    margin-bottom: 0px;
+}
+.product-rating i{
+    color: #ffd700;
+    font-size: 10px;
+}
+.product-content-image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.product-image {
+    max-width: 65px;
+    height: 65px;
+    border-radius: 15px;
+}
+.product-description p{
+    margin-bottom: 0px;
+}
+.product-buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap:5px;
+    width: 100%;
+}
+.add-to-cart{
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1.5;
+    color: #000000;
+    font-family: 'Poppins', sans-serif;
+    background-color: #d1a000;
+    border-radius: 5px;   
+    padding: 5px;
+}
+.buy-now{
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1.5;
+    color: #000000;
+    font-family: 'Poppins', sans-serif;
+    background-color: #26d603;
+    border-radius: 5px;
+    padding: 5px;
+}
+/* end main products */
+/* main filters */
+.main-filters{
+    max-width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+    
+}
+.filters-body-content-item ul li{
+    list-style: none;
+}
+.filters-body-content-item ul li :hover{
+    cursor: pointer;
+    color: #cc7108;
+    border: 1px solid #181616;
+    padding: 5px;
+    border-radius: 5px;
+}
+/****** dark mode ******/
+.dark-mode .main-content{
+    background-color: #232f3e !important;
+}
+.dark-mode .product-card{
+    background-color: #232f3e !important;
+}
+.dark-mode .product-title h3{
+    color: #ffffff !important;
+}
+.dark-mode .product-price{
+    color: #ffffff !important;
+}
+.dark-mode .product-description p{
+    color: #ffffff !important;
+}
+.dark-mode .product-buttons{
+    color: #ffffff !important;
+}
+.dark-mode .filters-title ,.dark-mode .filters-body-content-item{
+    color: #ffffff !important;
+}
+.dark-mode .filters-body-content-item ul li a{
+    color: #ffffff !important;
+}
+.dark-mode .filters-body-content-item ul li :hover{
+    color: #cc7108 !important;
+    border: 1px solid #ffffff !important;
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="asset/css/register.css">
+</head>
+<body>
+    <div class="content">
+        <form action="" id="registerForm">
+            <h2>register</h2>
+            <div class="input-box">
+            <input type="text" placeholder="Username" required id="username"/>
+            <i class="ri-user-fill"></i>
+            </div>
+            <div class="input-box">
+            <input type="email" placeholder="Email" required id="email"/>
+            <i class="ri-mail-fill"></i>
+            </div>
+            <div class="input-box">
+            <input type="password" id="password" placeholder="Password" required autocomplete="new-password" />
+            <i class="ri-eye-off-fill toggle-password" id="togglePassword"></i>
+            </div>
+            <div class="input-box">
+            <input type="password" id="confirm-password" placeholder="Confirm Password" required autocomplete="new-password" />
+            <i class="ri-eye-off-fill toggle-password" id="togglePassword"></i>
+            </div>
+            <div class="remember">
+            <label><input type="checkbox" />Remember me</label>
+            <a href="#">Forgot Password?</a>
+            </div>
+            <button type="submit" class="btnn">register</button>
+            <div class="button">
+            <p>Or sign up with:</p>
+            <div>
+                <a href="#"> <i class="fa-brands fa-google"></i> Google </a> -- <a href="#">
+                    <i class="fa-brands fa-facebook"></i> Facebook
+                </a>
+            </div>
+            <p>Already have an account? <a href="./login.html" style="color: #cf00e2;">Login Now</a></p>
+            </div>
+        </form>
+    </div>   
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js"></script>
+<script src="asset/scripts/register.js"></script>
+</html>

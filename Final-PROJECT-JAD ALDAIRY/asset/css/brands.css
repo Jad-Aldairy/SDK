@@ -1,0 +1,29 @@
+.brands{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-card-white{
+background-color: #fff;
+color: #000;
+max-width: 100px;
+border-radius: 5px;
+border: 1px solid #002d8d;
+}
+.brand-card-black{
+background-color: #000;
+color: #fff;
+max-width: 100px;
+border-radius: 5px;
+border: 1px solid #002d8d;
+}
+
+.brand-card-black p{
+    font-size: 25px;
+    color: #fff;
+    text-align: center;
+    margin: 3px;
+}

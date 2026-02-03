@@ -1,0 +1,58 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "PUBG COINS",
+      "description": "a large coins with direct shipping to your account!",
+      "image": "./files/products/PUBG COINS.png",
+      "priceBeforeDiscount": 20,
+      "priceAfterDiscount": 10,
+      "rating": 4
+    },
+    {
+      "id": 2,
+      "title": "adobe premiere",
+      "description": "Adobe Premiere Pro is a professional video",
+      "image": "./files/products/adobe premiere.png",
+      "priceBeforeDiscount": 25,
+      "priceAfterDiscount": 21,
+      "rating": 5
+    },
+    {
+      "id": 3,
+      "title": "canva pro",
+      "description": "Canva Pro is a professional design software",
+      "image": "./files/products/canva pro.webp",
+      "priceBeforeDiscount": 6,
+      "priceAfterDiscount": 2,
+      "rating": 5
+    },
+    {
+      "id": 4,
+      "title": "GTA V Enhanced",
+      "description": "Grand Theft Auto V is a popular action",
+      "image": "./files/products/GrandTheftAutoVEnhanced_.jpg",
+      "priceBeforeDiscount": 20,
+      "priceAfterDiscount": 14,
+      "rating": 4
+    },
+    {
+      "id": 5,
+      "title": "steam gift card",
+      "description": "Steam gift card is a virtual gift card that can be",
+      "image": "./files/products/steam-gift-card-10$.jpg",
+      "priceBeforeDiscount": 11,
+      "priceAfterDiscount": 10,
+      "rating": 5
+    },
+    {
+      "id": 6,
+      "title": "windows 11",
+      "description": "Windows 11 is a popular operating system",
+      "image": "./files/products/windows 11.jpg",
+      "priceBeforeDiscount": 6,
+      "priceAfterDiscount": 3,
+      "rating": 5
+    }
+  ]
+}
